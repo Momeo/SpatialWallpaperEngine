@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="transparency_check"
+        android:icon="@android:drawable/ic_menu_view"
+        android:shortcutShortLabel="@string/transparency_check">
+        <intent android:action="com.dreamin.pico.os6browser.CHECK_TRANSPARENCY"
+            android:targetPackage="com.dreamin.pico.os6browser"
+            android:targetClass="com.dreamin.pico.os6browser.TransparencyCheckActivity" />
+    </shortcut>
+</shortcuts>

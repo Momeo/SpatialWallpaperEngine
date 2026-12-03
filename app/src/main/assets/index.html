@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OS 6 窗口透明度测试</title>
+<style>
+  * { box-sizing: border-box }
+  html, body { height: 100%; margin: 0; background: transparent; }
+  body { display: grid; grid-template-columns: repeat(3, 1fr); font: 500 clamp(15px, 2.4vw, 38px) sans-serif; }
+  section { display: grid; place-items: end center; padding-bottom: 10vh; }
+  .tint { background: rgb(12 70 120 / 50%); }
+  .solid { background: rgb(17 95 190); }
+  span, button { color: white; background: #20252e; border: 0; border-radius: 8px; padding: .4em .7em; }
+  button { position: fixed; top: 2vh; left: 2vw; font: inherit; }
+  html[data-backed] { background: #e24d8a; }
+</style>
+<section><span>全透明</span></section>
+<section class="tint"><span>半透明</span></section>
+<section class="solid"><span>不透明</span></section>
+<button type="button" onclick="document.documentElement.toggleAttribute('data-backed')">切换对照底色</button>
+</html>

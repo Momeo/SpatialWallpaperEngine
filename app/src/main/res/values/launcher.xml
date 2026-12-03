@@ -1,0 +1,10 @@
+<resources>
+    <array name="wallpaper_icon_layers">
+        <item>@drawable/wallpaper_layer_1</item>
+        <item>@drawable/wallpaper_layer_0</item>
+    </array>
+    <array name="wallpaper_icon_sdf">
+        <item>@drawable/wallpaper_sdf_1</item>
+        <item>@drawable/wallpaper_sdf_0</item>
+    </array>
+</resources>
